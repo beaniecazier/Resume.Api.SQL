@@ -1,20 +1,26 @@
-﻿# Version 1.0.0-alpha-1.0.6
+﻿# VERSION 1.0.0-alpha-1.1.1
+Unify basic package information across namespace
+Update CONTRIBUTING.md with author
+Update README.me
 Update dependencies
 
-# Version 1.0.0-alpha-1.0.5
+# VERSION 1.0.0-alpha-1.0.6
 Update dependencies
 
-# Version 1.0.0-alpha-1.0.4
+# VERSION 1.0.0-alpha-1.0.5
 Update dependencies
 
-# Version 1.0.0-alpha-1.0.3
+# VERSION 1.0.0-alpha-1.0.4
 Update dependencies
 
-# Version 1.0.0-alpha-1.0.2
+# VERSION 1.0.0-alpha-1.0.3
 Update dependencies
 
-# 1.0.0-alpha-1.0.1
+# VERSION 1.0.0-alpha-1.0.2
 Update dependencies
 
-# 0.1.2-alpha
+# VERSION 1.0.0-alpha-1.0.1
+Update dependencies
+
+# VERSION 0.1.2-alpha
 Update dependencies

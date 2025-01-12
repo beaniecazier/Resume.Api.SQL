@@ -8,12 +8,31 @@
     <GeneratePackageOnBuild>True</GeneratePackageOnBuild>
     <PackageOutputPath>D:\source\Nuget</PackageOutputPath>
     <VersionPrefix>1.0.0</VersionPrefix>
-    <VersionSuffix>alpha-1.0.6</VersionSuffix>
+    <VersionSuffix>alpha-1.1.1</VersionSuffix>
+    <PackageId>Gay.TCazier.pkg.BeaniesUtilities.$(AssemblyName)</PackageId>
+    <Title>Resume API SQL Utilities</Title>
+    <PackageProjectUrl>tcazier.gay</PackageProjectUrl>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <AssemblyVersion>$(VersionPrefix).0</AssemblyVersion>
+    <FileVersion>$(VersionPrefix).0</FileVersion>
+    <PackageLicenseFile>LICENSE.txt</PackageLicenseFile>
+    <PackageRequireLicenseAcceptance>True</PackageRequireLicenseAcceptance>
   </PropertyGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\..\Models\Resume\Resume.Models.csproj" />
-    <ProjectReference Include="..\SQLDataOperations\SQLDataOperations.csproj" />
+    <PackageReference Include="Gay.TCazier.pkg.BeaniesUtilities.Resume.Models" Version="1.0.0-alpha-1.2.1" />
+    <PackageReference Include="Gay.TCazier.pkg.BeaniesUtilities.SQLDataOperations" Version="1.0.0-alpha-1.2.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="LICENSE.txt">
+      <Pack>True</Pack>
+      <PackagePath>\</PackagePath>
+    </None>
+    <None Update="README.md">
+      <Pack>True</Pack>
+      <PackagePath>\</PackagePath>
+    </None>
   </ItemGroup>
 
 </Project>
