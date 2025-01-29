@@ -1,4 +1,8 @@
-﻿# VERSION 1.0.0-alpha-1.1.1
+﻿# VERSION 1.0.0-alpha-1.2.0
+Update dependencies
+Update database mappings
+
+# VERSION 1.0.0-alpha-1.1.1
 Unify basic package information across namespace
 Update CONTRIBUTING.md with author
 Update README.me

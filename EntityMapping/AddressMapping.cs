@@ -42,7 +42,7 @@ public class AddressMapping : BaseModelMapping<AddressModel>
             .IsRequired();
 
         builder.Property(x => x.StreetType)
-            .HasColumnType("varchar")
+            .HasColumnType("nvarchar")
             .HasMaxLength(64)
             .IsRequired();
 
@@ -60,11 +60,16 @@ public class AddressMapping : BaseModelMapping<AddressModel>
             .IsRequired();
 
         builder.Property(x => x.Region)
-            .HasColumnType("varchar")
+            .HasColumnType("nvarchar")
             .HasMaxLength(256);
 
+        builder.Property(x => x.State)
+            .HasColumnType("nvarchar")
+            .HasMaxLength(256)
+            .IsRequired();
+
         builder.Property(x => x.Country)
-            .HasColumnType("varchar")
+            .HasColumnType("nvarchar")
             .HasMaxLength(256)
             .IsRequired();
 

@@ -21,13 +21,14 @@ public class WorkExperienceMapping : BaseModelMapping<WorkExperienceModel>
             .HasKey(x => x.EntryIdentity);
 
         builder.Property(x => x.Company)
-            .HasColumnType("varchar")
+            .HasColumnType("nvarchar")
             .HasMaxLength(512)
             .IsRequired();
 
         builder.Property(x => x.StartDate)
             .HasColumnType("char(8)")
-            .HasConversion(new DateTimeToChar8Converter());
+            .HasConversion(new DateTimeToChar8Converter())
+            .IsRequired();
 
         builder.Property(x => x.EndDate)
             .HasColumnType("char(8)")

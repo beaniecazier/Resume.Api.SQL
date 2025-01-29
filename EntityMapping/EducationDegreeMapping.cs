@@ -25,7 +25,8 @@ public class EducationDegreeMapping : BaseModelMapping<EducationDegreeModel>
 
         builder.Property(x => x.StartDate)
             .HasColumnType("char(8)")
-            .HasConversion(new DateTimeToChar8Converter());
+            .HasConversion(new DateTimeToChar8Converter())
+            .IsRequired();
 
         builder.Property(x => x.EndDate)
             .HasColumnType("char(8)")

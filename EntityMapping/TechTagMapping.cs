@@ -19,6 +19,9 @@ public class TechTagMapping : BaseModelMapping<TechTagModel>
         builder.ToTable(TABLENAME)
             .HasKey(x => x.EntryIdentity);
 
+        builder.Property(x => x.Category).
+            IsRequired();
+
         builder.Property(x => x.URL)
             .HasColumnType("ntext")
             .HasColumnName("Link");
