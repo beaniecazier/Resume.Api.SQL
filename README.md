@@ -1,1 +1,1 @@
-Yes I dont having any contents now fuck off VS
+Sql mappings and sql related code for Resume API

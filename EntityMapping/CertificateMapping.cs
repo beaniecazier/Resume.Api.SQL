@@ -20,10 +20,19 @@ public class CertificateMapping : BaseModelMapping<CertificateModel>
         builder.ToTable(TABLENAME)
             .HasKey(x => x.EntryIdentity);
 
+        builder.Property(x => x.CertificateID)
+            .HasColumnType("nvarchar")
+            .HasMaxLength(128);
+
         builder.Property(x => x.IssueDate)
             .HasColumnType("char(8)")
             .HasConversion(new DateTimeToChar8Converter())
-            .HasColumnName("IssuedOn");
+            .HasColumnName("IssuedOn")
+            .IsRequired();
+
+        builder.Property(x => x.ExpirationDate)
+            .HasColumnType("char(8)")
+            .HasConversion(new DateTimeToChar8Converter());
 
         builder.Property(x => x.Link)
             .HasColumnType("ntext");

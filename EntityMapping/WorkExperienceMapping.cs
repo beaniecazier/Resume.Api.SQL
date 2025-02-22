@@ -20,10 +20,13 @@ public class WorkExperienceMapping : BaseModelMapping<WorkExperienceModel>
         builder.ToTable(TABLENAME)
             .HasKey(x => x.EntryIdentity);
 
-        builder.Property(x => x.Company)
-            .HasColumnType("nvarchar")
-            .HasMaxLength(512)
+        builder.HasOne(x => x.Company)
+            .WithMany()
+            .HasForeignKey("CompanyId")
             .IsRequired();
+
+        //builder.Property(x => x.EmploymentType)
+        //    .IsRequired();
 
         builder.Property(x => x.StartDate)
             .HasColumnType("char(8)")
@@ -39,6 +42,11 @@ public class WorkExperienceMapping : BaseModelMapping<WorkExperienceModel>
             .IsRequired();
 
         builder.Property(work => work.Responsibilities)
+            .IsRequired();
+        
+        builder.Property(x => x.EmploymentType)
+            .HasColumnType("int")
+            .HasConversion<int>()
             .IsRequired();
 
         builder.HasMany(experience => experience.TechUsed)
