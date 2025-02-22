@@ -15,7 +15,8 @@ deploy:
       <configuration>
         <packageSources>
           <add key=\"nuget.org\" value=\"https://api.nuget.org/v3/index.json\" />
-          <add key=\"GroupPackageBeanieUtilities\" value=\"${CI_API_V4_URL}/groups/$GROUP_ID/-/packages/nuget/index.json\" />
+          <add key=\"GroupPackageBeanieUtilities\" value=\"${CI_API_V4_URL}/groups/$NUGET_GROUP_ID_BEANIESUTILITIES/-/packages/nuget/index.json\" />
+          <add key=\"GroupPackageResume\" value=\"${CI_API_V4_URL}/groups/$GROUP_ID/-/packages/nuget/index.json\" />
         </packageSources>
         <packageSourceCredentials>
           <GroupPackageBeanieUtilities>
