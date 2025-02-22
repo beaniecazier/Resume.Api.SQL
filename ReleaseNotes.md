@@ -1,4 +1,11 @@
-﻿# VERSION 1.0.0-alpha-1.2.0
+﻿# VERSION 1.0.0-alpha-1.3.0
+Move some mappings to base sql utilities project
+Update some model mappings
+Add git action CICD pipeline to make and publish nuget package
+Add package icon
+Update project documentation
+
+# VERSION 1.0.0-alpha-1.2.0
 Update dependencies
 Update database mappings
 
