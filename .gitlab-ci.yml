@@ -23,6 +23,10 @@ deploy:
             <add key=\"Username\" value=\"$GITLAB_USER_LOGIN\" />
             <add key=\"ClearTextPassword\" value=\"$NUGET_AUTH_TOKEN\" />
           </GroupPackageBeanieUtilities>
+          <GroupPackageResume>
+            <add key=\"Username\" value=\"$GITLAB_USER_LOGIN\" />
+            <add key=\"ClearTextPassword\" value=\"$NUGET_AUTH_TOKEN\" />
+          </GroupPackageResume>
         </packageSourceCredentials>
       </configuration>" > ~/.nuget/NuGet/NuGet.Config
   script:
