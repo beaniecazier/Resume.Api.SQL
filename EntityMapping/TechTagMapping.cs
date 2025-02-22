@@ -2,6 +2,7 @@
 using Microsoft.EntityFrameworkCore;
 using BeaniesUtilities.SQLDataOperations.EntityMapping;
 using BeaniesUtilities.Models.Resume;
+using BeaniesUtilities.SQLDataOperations.ValueConverters;
 
 namespace BeaniesUtilities.SQLDataOperations.Resume.SQL.EntityMapping;
 
@@ -20,6 +21,7 @@ public class TechTagMapping : BaseModelMapping<TechTagModel>
             .HasKey(x => x.EntryIdentity);
 
         builder.Property(x => x.Category).
+            HasConversion(new ListSkillCategoryToIntArrayConverter()).
             IsRequired();
 
         builder.Property(x => x.URL)
